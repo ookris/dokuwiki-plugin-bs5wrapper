@@ -1,0 +1,7 @@
+base   bs5wrapper
+author WinISO.pl
+email  poczta@winiso.pl
+date   2026-12-25
+name   Bootstrap 5 Wrapper Plugin
+desc   Bootstrap 5.3 components in wiki pages: panels, callouts, alerts, labels, buttons, grid, tabs, accordion, steps, galleries and more. Based on the bootswrapper plugin by Giuseppe Di Terlizzi.
+url    https://www.dokuwiki.org/plugin:bs5wrapper

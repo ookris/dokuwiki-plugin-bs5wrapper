@@ -1,0 +1,742 @@
+/*
+ * Bootstrap 5 Wrapper: base styles
+ *
+ * The bootstrap5 template defines the look of the components (colors, spacing, radii) in css/content.css.
+ * Here is only the layout needed to keep components readable with other templates based on Bootstrap 5.
+ */
+
+.wi-callout {
+    display: flex;
+    gap: .75rem;
+}
+
+.wi-callout-body,
+.wi-alert-body {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.wi-tooltip {
+    border-bottom: 1px dotted;
+    cursor: help;
+}
+
+/* ------------------------------------------------------------------ */
+/* "Insert element" dialog on the editor toolbar (script.js) */
+/*
+ * Fields and buttons have Bootstrap 5 classes (form-control, btn…); here is only the layout of the dialog.
+ * Colors come from Bootstrap variables, so the dialog adopts the look of the template.
+ * The file is processed by the LESS compiler in lib/exe/css.php: min() and calc() are quoted as ~"…".
+ */
+
+.wi-wrapper-dialog {
+    width: ~"min(56rem, calc(100vw - 1rem))";
+    max-height: ~"calc(100dvh - 1rem)";
+    padding: 0;
+    border: 1px solid var(--bs-border-color, #dee2e6);
+    border-radius: var(--bs-border-radius-lg, .5rem);
+    background: var(--bs-body-bg, #fff);
+    color: var(--bs-body-color, #212529);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, .2);
+}
+
+.wi-wrapper-dialog::backdrop {
+    background: rgba(15, 27, 45, .45);
+}
+
+.wi-wrapper-form {
+    display: flex;
+    flex-direction: column;
+    max-height: ~"calc(100dvh - 1rem)";
+    margin: 0;
+}
+
+.wi-wrapper-header,
+.wi-wrapper-footer {
+    display: flex;
+    flex: 0 0 auto;
+    align-items: center;
+    gap: .5rem;
+    padding: .75rem 1rem;
+}
+
+.wi-wrapper-header {
+    justify-content: space-between;
+    border-bottom: 1px solid var(--bs-border-color, #dee2e6);
+}
+
+.wi-wrapper-header h2 {
+    margin: 0;
+    font-size: 1.125rem;
+}
+
+/* "Insert" button in the primary color of the theme (btn-primary of Bootstrap has a fixed compiled color) */
+.wi-wrapper-dialog .btn-primary {
+    --bs-btn-bg: var(--bs-primary, #0d6efd);
+    --bs-btn-border-color: var(--bs-primary, #0d6efd);
+    --bs-btn-hover-bg: var(--bs-primary-text-emphasis, #0a58ca);
+    --bs-btn-hover-border-color: var(--bs-primary-text-emphasis, #0a58ca);
+    --bs-btn-active-bg: var(--bs-primary-text-emphasis, #0a58ca);
+    --bs-btn-active-border-color: var(--bs-primary-text-emphasis, #0a58ca);
+}
+
+.wi-wrapper-footer {
+    justify-content: flex-end;
+    border-top: 1px solid var(--bs-border-color, #dee2e6);
+}
+
+.wi-wrapper-body {
+    display: grid;
+    grid-template-columns: 11rem minmax(0, 1fr);
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: auto;
+}
+
+.wi-wrapper-list {
+    display: flex;
+    flex-direction: column;
+    gap: .25rem;
+    padding: 1rem;
+    border-right: 1px solid var(--bs-border-color, #dee2e6);
+}
+
+.wi-wrapper-list .btn {
+    text-align: start;
+    transition: none; /* the chosen element is visible at once */
+}
+
+.wi-wrapper-list .btn[aria-pressed="true"] {
+    border-color: var(--bs-primary, #0d6efd);
+    background: var(--bs-primary, #0d6efd);
+    color: var(--wi-on-primary, #fff);
+}
+
+.wi-wrapper-main {
+    padding: 1rem;
+}
+
+.wi-wrapper-heading {
+    margin: 0 0 .25rem;
+    font-size: 1rem;
+}
+
+.wi-wrapper-desc {
+    margin-bottom: 1rem;
+    color: var(--bs-secondary-color, #6c757d);
+    font-size: .875rem;
+}
+
+.wi-wrapper-fields {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+    gap: .75rem 1rem;
+    align-items: start;
+}
+
+.wi-wrapper-field {
+    margin: 0;
+}
+
+.wi-wrapper-field .form-label {
+    margin-bottom: .25rem;
+    font-size: .875rem;
+    font-weight: 600;
+}
+
+.wi-wrapper-field code {
+    font-weight: 400;
+    font-size: .8125em;
+}
+
+.wi-wrapper-field.form-check {
+    align-self: end;
+    margin-bottom: .25rem;
+}
+
+.wi-wrapper-icon {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+}
+
+.wi-wrapper-icon i {
+    flex: 0 0 1.25rem;
+    font-size: 1.125rem;
+    text-align: center;
+}
+
+.wi-wrapper-more {
+    margin: .75rem 0 1rem;
+}
+
+.wi-wrapper-more summary {
+    margin-bottom: .5rem;
+    cursor: pointer;
+    font-size: .875rem;
+}
+
+.wi-wrapper-more > .wi-wrapper-field + .wi-wrapper-field {
+    margin-top: .75rem;
+}
+
+.wi-wrapper-main > .wi-wrapper-field {
+    margin-top: 1rem;
+}
+
+.wi-wrapper-main textarea {
+    font-family: var(--bs-font-monospace, monospace);
+}
+
+.wi-wrapper-preview {
+    margin-top: 1rem;
+}
+
+.wi-wrapper-preview pre {
+    max-height: 12rem;
+    margin: 0;
+    padding: .5rem .75rem;
+    overflow: auto;
+    border-radius: var(--bs-border-radius, .375rem);
+    background: var(--bs-tertiary-bg, #f8f9fa);
+    font-size: .8125rem;
+    white-space: pre-wrap;
+    word-break: break-word;
+}
+
+@media (max-width: 575.98px) {
+    .wi-wrapper-body {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .wi-wrapper-list {
+        flex-flow: row wrap;
+        border-right: 0;
+        border-bottom: 1px solid var(--bs-border-color, #dee2e6);
+    }
+}
+
+/* ------------------------------------------------------------------ */
+/* Image with a caption [{{…|caption}}] (syntax/figure.php) */
+/*
+ * The image defines the width of the figure: the caption has contain: inline-size, so it does not stretch the frame
+ * but wraps to the width of the image.
+ */
+
+/* block, not inline-block as .figure in Bootstrap: otherwise margin auto (center, phones) does not work */
+.figure.wi-figure {
+    display: block;
+}
+
+.wi-figure {
+    width: fit-content;
+    max-width: 100%;
+    margin: .25rem 0 1rem;
+}
+
+.wi-figure-end {
+    float: right;
+    clear: right;
+    margin-left: 1.5rem;
+}
+
+.wi-figure-start {
+    float: left;
+    clear: left;
+    margin-right: 1.5rem;
+}
+
+.wi-figure-center {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.wi-figure-link {
+    position: relative;
+    display: block;
+}
+
+.wi-figure-img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+}
+
+.wi-figure-caption {
+    contain: inline-size;
+}
+
+.wi-figure-zoom {
+    position: absolute;
+    right: .375rem;
+    bottom: .375rem;
+}
+
+/* on phones text does not wrap around the image (only a few letters per line fit next to a 200 px image) */
+@media (max-width: 575.98px) {
+    .wi-figure-end,
+    .wi-figure-start {
+        float: none;
+        margin: .5rem auto 1rem;
+    }
+}
+
+/* ------------------------------------------------------------------ */
+/* Gallery {{gallery>…}} (syntax/gallery.php) */
+/* Grid: columns not narrower than a thumbnail (--wi-gallery-size from PHP), or a fixed number of columns. */
+
+.wi-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(~"min(var(--wi-gallery-size, 150px), 100%)", 1fr));
+    gap: .75rem;
+    margin: 0 0 1rem;
+}
+
+.wi-gallery.wi-gallery-cols {
+    grid-template-columns: repeat(var(--wi-gallery-cols), minmax(0, 1fr));
+}
+
+.wi-gallery-left,
+.wi-gallery-right,
+.wi-gallery-center {
+    grid-template-columns: repeat(auto-fill, var(--wi-gallery-size, 150px));
+}
+
+.wi-gallery-right {
+    justify-content: end;
+}
+
+.wi-gallery-center {
+    justify-content: center;
+}
+
+.wi-gallery-item {
+    margin: 0;
+    min-width: 0;
+}
+
+.wi-gallery-link {
+    display: block;
+}
+
+.wi-gallery-img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.wi-gallery-caption a {
+    display: block;
+    overflow-wrap: anywhere;
+}
+
+@media (max-width: 575.98px) {
+    .wi-gallery:not(.wi-gallery-cols) {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+/* preview window (script.js): the image fits into the window, arrows on both sides */
+.wi-lightbox-body {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wi-lightbox-img {
+    display: block;
+    max-width: 100%;
+    max-height: 75vh;
+    height: auto;
+}
+
+.wi-lightbox-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.wi-lightbox-prev {
+    left: .5rem;
+}
+
+.wi-lightbox-next {
+    right: .5rem;
+}
+
+.wi-lightbox-counter {
+    margin-left: auto;
+    padding: 0 .75rem;
+    white-space: nowrap;
+}
+
+/* ------------------------------------------------------------------ */
+/* Frame {{url>…}} (syntax/iframe.php) */
+
+.wi-iframe {
+    max-width: 100%;
+}
+
+.wi-iframe-noborder {
+    border: 0;
+}
+
+.wi-iframe-start {
+    float: left;
+    margin-right: 1rem;
+}
+
+.wi-iframe-end {
+    float: right;
+    margin-left: 1rem;
+}
+
+.wi-iframe-ratio {
+    display: block;
+}
+
+/* ------------------------------------------------------------------ */
+/* Copyable text <copy> and <COPY> (syntax/copy.php) */
+
+/*
+ * Inline without background and border (several checksums one below the other look like plain text). The outline appears
+ * only when hovering the clipboard icon or reaching it with the Tab key: it shows which text will be copied. After
+ * copying it has the success color for 2 s (together with the check icon). It is an outline, so the text next to it does
+ * not move. Browsers without :has() (Firefox before 121) show only the button with a hover effect.
+ */
+.wi-copy {
+    display: inline-flex;
+    align-items: center;
+    gap: .125rem;
+    max-width: 100%;
+    padding: 0 0 0 .25rem;
+    border-radius: var(--wi-radius-xs, 6px);
+    vertical-align: baseline;
+    outline: 1px solid transparent;
+    outline-offset: 1px;
+    transition: outline-color .15s ease;
+}
+
+.wi-copy:has(.wi-copy-btn:hover),
+.wi-copy:has(.wi-copy-btn:focus-visible) {
+    outline-color: var(--wi-primary, var(--bs-primary, #0d6efd));
+}
+
+.wi-copy:has(.wi-copy-btn.wi-copied) {
+    outline-color: var(--wi-success, var(--bs-success, #198754));
+}
+
+.wi-copy-text {
+    min-width: 0;
+    font-family: var(--wi-font-mono, var(--bs-font-monospace, monospace));
+    font-size: .875em;
+    overflow-wrap: anywhere;
+}
+
+.wi-copy-btn {
+    display: inline-flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 1.5rem; /* 24 px: minimum touch target according to WCAG 2.2 AA */
+    height: 1.5rem;
+    padding: 0;
+    border: 0;
+    border-radius: var(--wi-radius-xs, 6px);
+    background: transparent;
+    color: var(--wi-text-muted, var(--bs-secondary-color, #6c757d));
+    font-size: .875rem;
+    line-height: 1;
+}
+
+.wi-copy-btn:hover {
+    background: var(--wi-primary-subtle, var(--bs-primary-bg-subtle, #cfe2ff));
+    color: var(--wi-primary-hover, var(--bs-primary, #0d6efd));
+}
+
+.wi-copy-btn:focus-visible {
+    outline: 2px solid var(--wi-primary, var(--bs-primary, #0d6efd));
+    outline-offset: 1px;
+}
+
+.wi-copy-btn.wi-copied {
+    color: var(--wi-success-text, var(--bs-success-text-emphasis, #0a3622));
+}
+
+/* Block: like a code block (background and border stay), button in the top right corner, line breaks are kept */
+.wi-copy-block {
+    position: relative;
+    display: block;
+    margin: 0 0 1rem;
+    padding: 0;
+    border: 1px solid var(--wi-border, var(--bs-border-color, #dee2e6));
+    border-radius: var(--wi-radius, 10px);
+    background: var(--wi-surface-alt, var(--bs-secondary-bg, #e9ecef));
+    color: var(--wi-text-neu, var(--bs-body-color, #212529));
+    outline: 0;
+    transition: border-color .15s ease;
+}
+
+/* The block already has a frame: hovering the button changes its color instead of adding an outline */
+.wi-copy-block:has(.wi-copy-btn:hover),
+.wi-copy-block:has(.wi-copy-btn:focus-visible) {
+    border-color: var(--wi-primary, var(--bs-primary, #0d6efd));
+}
+
+.wi-copy-block:has(.wi-copy-btn.wi-copied) {
+    border-color: var(--wi-success, var(--bs-success, #198754));
+}
+
+.wi-copy-block .wi-copy-text {
+    display: block;
+    margin: 0;
+    padding: .75rem 2.75rem .75rem 1rem;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: .8125rem;
+    line-height: 1.6;
+    white-space: pre-wrap;
+}
+
+.wi-copy-block .wi-copy-btn {
+    position: absolute;
+    top: .5rem;
+    right: .5rem;
+    width: 2rem;
+    height: 2rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wi-copy,
+    .wi-copy-block {
+        transition: none;
+    }
+}
+
+/* Copying does not work without JS: only the text remains */
+.no-js .wi-copy-btn {
+    display: none;
+}
+
+/* ------------------------------------------------------------------ */
+/* Tabs <tabs> / <tab> (syntax/tabs.php, syntax/tab.php) */
+/* Bootstrap buttons (nav-tabs), theme colors in the nav variables. */
+
+.wi-tabs {
+    margin: 1rem 0 1.5rem;
+}
+
+.wi-tabs-nav {
+    --bs-nav-link-color: var(--wi-primary, var(--bs-primary, #0d6efd));
+    --bs-nav-link-hover-color: var(--wi-primary-hover, var(--bs-link-hover-color, #0a58ca));
+    --bs-nav-link-font-weight: 600;
+    --bs-nav-link-padding-x: .875rem;
+    --bs-nav-link-padding-y: .5rem;
+    --bs-nav-tabs-border-color: var(--wi-border, var(--bs-border-color, #dee2e6));
+    --bs-nav-tabs-border-radius: var(--wi-radius-sm, .375rem);
+    --bs-nav-tabs-link-hover-border-color: transparent;
+    --bs-nav-tabs-link-active-color: var(--wi-heading, var(--bs-emphasis-color, #000));
+    --bs-nav-tabs-link-active-bg: var(--wi-surface, var(--bs-body-bg, #fff));
+    --bs-nav-tabs-link-active-border-color: var(--wi-border, #dee2e6) var(--wi-border, #dee2e6) var(--wi-surface, #fff);
+    gap: .125rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.wi-tabs-nav .nav-item {
+    margin: 0;
+}
+
+.wi-tabs-nav .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .375rem;
+    min-height: 2.75rem; /* 44 px: touch target */
+    font-family: var(--wi-font-heading, inherit);
+    font-size: .9375rem;
+}
+
+.wi-tabs-nav .nav-link:hover:not(.active) {
+    background: var(--wi-surface-alt, var(--bs-tertiary-bg, #f8f9fa));
+}
+
+.wi-tabs-nav .nav-link:focus-visible {
+    outline: 2px solid var(--wi-primary, var(--bs-primary, #0d6efd));
+    outline-offset: -2px;
+    box-shadow: none;
+}
+
+.wi-tabs-content {
+    padding-top: 1rem;
+}
+
+.wi-tab-pane:focus-visible {
+    outline: 2px solid var(--wi-primary, var(--bs-primary, #0d6efd));
+    outline-offset: 4px;
+    border-radius: var(--wi-radius-xs, .25rem);
+}
+
+.wi-tab-pane > :last-child {
+    margin-bottom: 0;
+}
+
+/* Tab title in the content: only without JS, in print and for a <tab> outside of <tabs> */
+.wi-tab-title {
+    display: none;
+    margin: 0 0 .5rem;
+    color: var(--wi-heading, inherit);
+    font-family: var(--wi-font-heading, inherit);
+    font-weight: 700;
+}
+
+.wi-tab-title .bi {
+    margin-right: .25rem;
+}
+
+.wi-tab-title.wi-tab-title-visible,
+.no-js .wi-tab-title {
+    display: block;
+}
+
+.no-js .wi-tabs-nav {
+    display: none;
+}
+
+.no-js .wi-tabs-content > .tab-pane {
+    display: block;
+    margin-bottom: 1.25rem;
+}
+
+@media print {
+    .wi-tabs-nav {
+        display: none;
+    }
+
+    .wi-tabs-content > .tab-pane {
+        display: block;
+        margin-bottom: 1rem;
+    }
+
+    .wi-tab-title {
+        display: block;
+    }
+}
+
+/* ------------------------------------------------------------------ */
+/* List of steps <steps> (syntax/steps.php) */
+/* Numbers in circles from a CSS counter (decorative: / "" hides them from */
+/* screen readers, which announce the number of the list item). */
+
+.wi-steps {
+    --wi-step-bg: var(--wi-primary, var(--bs-primary, #0d6efd));
+    --wi-step-text: var(--wi-on-primary, #fff);
+    --wi-step-border: var(--wi-primary, var(--bs-primary, #0d6efd));
+    margin: 1rem 0 1.5rem;
+}
+
+.wi-steps-default {
+    --wi-step-bg: var(--wi-surface-alt, var(--bs-tertiary-bg, #f8f9fa));
+    --wi-step-text: var(--wi-heading, inherit);
+    --wi-step-border: var(--wi-border-strong, var(--bs-border-color, #dee2e6));
+}
+
+.wi-steps-success {
+    --wi-step-bg: var(--wi-success-bg, #d1e7dd);
+    --wi-step-text: var(--wi-success-text, #0a3622);
+    --wi-step-border: var(--wi-success-border, #a3cfbb);
+}
+
+.wi-steps-info {
+    --wi-step-bg: var(--wi-info-bg, #cff4fc);
+    --wi-step-text: var(--wi-info-text, #055160);
+    --wi-step-border: var(--wi-info-border, #9eeaf9);
+}
+
+.wi-steps-warning {
+    --wi-step-bg: var(--wi-warning-bg, #fff3cd);
+    --wi-step-text: var(--wi-warning-text, #664d03);
+    --wi-step-border: var(--wi-warning-border, #ffe69c);
+}
+
+.wi-steps-danger {
+    --wi-step-bg: var(--wi-danger-bg, #f8d7da);
+    --wi-step-text: var(--wi-danger-text, #58151c);
+    --wi-step-border: var(--wi-danger-border, #f1aeb5);
+}
+
+.wi-steps > ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: wi-step;
+}
+
+.wi-steps > ol > li {
+    position: relative;
+    min-height: 2rem;
+    margin: 0;
+    padding: 0 0 1.5rem 2.875rem;
+    counter-increment: wi-step;
+}
+
+.wi-steps > ol > li:last-child {
+    padding-bottom: 0;
+}
+
+.wi-steps > ol > li::before {
+    content: counter(wi-step);
+    content: ~'counter(wi-step) / ""';
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2rem;
+    height: 2rem;
+    border: 1px solid var(--wi-step-border);
+    border-radius: 50%;
+    background: var(--wi-step-bg);
+    color: var(--wi-step-text);
+    font-family: var(--wi-font-heading, inherit);
+    font-size: .875rem;
+    font-weight: 700;
+    line-height: 1;
+}
+
+/* line from the circle to the next step */
+.wi-steps > ol > li:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: ~"calc(2rem + 4px)";
+    bottom: 4px;
+    left: ~"calc(1rem - 1px)";
+    width: 2px;
+    border-radius: 1px;
+    background: var(--wi-border-strong, var(--bs-border-color, #dee2e6));
+}
+
+.wi-steps > ol > li > .li {
+    padding-top: .25rem;
+}
+
+@media print {
+    .wi-steps > ol {
+        padding-left: 1.5rem;
+        list-style: decimal;
+    }
+
+    .wi-steps > ol > li {
+        min-height: 0;
+        padding: 0 0 .25rem;
+    }
+
+    .wi-steps > ol > li::before,
+    .wi-steps > ol > li::after {
+        display: none;
+    }
+}
