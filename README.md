@@ -5,6 +5,21 @@ Bootstrap **5.3** components in wiki pages. Based on the
 the tags and attributes are the same, the HTML is written for Bootstrap 5. This is an independent project,
 not an official new version of bootswrapper.
 
+## Screenshots
+
+!["Insert element" dialog in the editor](https://raw.githubusercontent.com/ookris/dokuwiki-plugin-bs5wrapper/main/.github/screenshots/01-editor-dialog.png)
+
+![Callouts, alerts, labels and text styles](https://raw.githubusercontent.com/ookris/dokuwiki-plugin-bs5wrapper/main/.github/screenshots/04-callouts-alerts-labels.png)
+
+![Panels in a grid and an accordion](https://raw.githubusercontent.com/ookris/dokuwiki-plugin-bs5wrapper/main/.github/screenshots/05-panels-grid-accordion.png)
+
+![Buttons, tabs, steps, text to copy and a tooltip](https://raw.githubusercontent.com/ookris/dokuwiki-plugin-bs5wrapper/main/.github/screenshots/06-buttons-tabs-steps-copy.png)
+
+![Image gallery and an image with a caption](https://raw.githubusercontent.com/ookris/dokuwiki-plugin-bs5wrapper/main/.github/screenshots/07-gallery-image.png)
+
+More screenshots (preview, gallery window, dark theme):
+[.github/screenshots](https://github.com/ookris/dokuwiki-plugin-bs5wrapper/tree/main/.github/screenshots).
+
 ## Requirements
 
 - DokuWiki 2026-07-14 "Mort" (the release it was developed and tested with),

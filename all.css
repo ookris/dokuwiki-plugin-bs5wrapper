@@ -72,12 +72,27 @@
 
 /* "Insert" button in the primary color of the theme (btn-primary of Bootstrap has a fixed compiled color) */
 .wi-wrapper-dialog .btn-primary {
+    --bs-btn-color: var(--wi-on-primary, #fff);
     --bs-btn-bg: var(--bs-primary, #0d6efd);
     --bs-btn-border-color: var(--bs-primary, #0d6efd);
+    --bs-btn-hover-color: var(--wi-on-primary, #fff);
     --bs-btn-hover-bg: var(--bs-primary-text-emphasis, #0a58ca);
     --bs-btn-hover-border-color: var(--bs-primary-text-emphasis, #0a58ca);
+    --bs-btn-active-color: var(--wi-on-primary, #fff);
     --bs-btn-active-bg: var(--bs-primary-text-emphasis, #0a58ca);
     --bs-btn-active-border-color: var(--bs-primary-text-emphasis, #0a58ca);
+}
+
+/* other buttons: theme colors instead of a fixed gray that is hard to read on a dark background */
+.wi-wrapper-dialog .btn-outline-secondary {
+    --bs-btn-color: var(--bs-body-color, #212529);
+    --bs-btn-border-color: var(--bs-secondary-color, #6c757d);
+    --bs-btn-hover-color: var(--bs-body-color, #212529);
+    --bs-btn-hover-bg: var(--bs-tertiary-bg, #f8f9fa);
+    --bs-btn-hover-border-color: var(--bs-body-color, #212529);
+    --bs-btn-active-color: var(--bs-body-color, #212529);
+    --bs-btn-active-bg: var(--bs-secondary-bg, #e9ecef);
+    --bs-btn-active-border-color: var(--bs-body-color, #212529);
 }
 
 .wi-wrapper-footer {
